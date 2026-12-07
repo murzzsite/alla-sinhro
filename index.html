@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Алла Алексеевна Иванова - психолог, синхропсихология. Работа с тревогой</title>
+<meta name="description" content="Тревога не враг, а сигнал. Психолог Алла Алексеевна Иванова помогает понять, откуда он берётся, методом синхропсихологии. Гайд в боте и запись на консультацию.">
+<meta property="og:title" content="Тревога не враг. Это сигнал">
+<meta property="og:image" content="https://murzzsite.github.io/alla-sinhro/img/alla.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%238C1F32' stroke-width='3'/%3E%3Ccircle cx='16' cy='4' r='4' fill='%238C1F32'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oranienbaum&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#"><b>Алла Алексеевна Иванова</b><span>психолог, синхропсихология</span></a>
+  <nav><a href="#signal">Как я работаю</a><a href="#routes">С чем прийти</a><a href="#about">Обо мне</a></nav>
+  <a class="btn small" href="#form">Записаться</a>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-text">
+    <h1>Тревога не&nbsp;враг. Это <em>сигнал</em></h1>
+    <p>Вопрос не в том, как от неё избавиться, а в том, о чём она сигналит. Покрутите круг и найдите тот страх, который звучит как ваш.</p>
+    <div class="reading" aria-live="polite">
+      <p class="r-quote" id="rQuote"></p>
+      <h2 id="rName"></h2>
+      <dl>
+        <dt>Что происходит</dt><dd id="rWhat"></dd>
+        <dt>Чего просит</dt><dd id="rWant"></dd>
+        <dt>Задача</dt><dd id="rTask"></dd>
+      </dl>
+      <a class="btn" href="#form" id="rBtn">Разобрать это на консультации</a>
+    </div>
+  </div>
+  <div class="wheel-wrap">
+    <div class="wheel" id="wheel" role="listbox" aria-label="Семь сигналов тревоги" tabindex="0">
+      <svg viewBox="0 0 400 400" aria-hidden="true">
+        <g id="ticks"></g>
+        <circle cx="200" cy="200" r="170" class="ring"/>
+        <circle cx="200" cy="200" r="118" class="ring thin"/>
+        <g id="chords"></g>
+      </svg>
+      <div id="nodes"></div>
+      <div class="center"><span id="cGlyph"></span><small>тяните круг</small></div>
+    </div>
+    <div class="pointer" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section class="familiar">
+  <p>«Я постоянно тревожусь»</p>
+  <p>«Я не могу расслабиться»</p>
+  <p>«Я всё время жду подвоха»</p>
+  <p class="after">Вам давали техники, упражнения, дыхание. Становилось легче, а потом тревога возвращалась.</p>
+</section>
+
+<section class="signal" id="signal">
+  <div class="pin">
+    <div class="signal-head">
+      <h2>Что происходит с сигналом, когда его слышат</h2>
+    </div>
+    <canvas id="wave" aria-hidden="true"></canvas>
+    <ol class="steps">
+      <li class="on"><b>Увидеть свою природу</b><p>Смотрим карту и видим, какая у вас природа и какой тип тревоги основной. Это не предсказание, а системный анализ личности.</p></li>
+      <li><b>Найти установку</b><p>«Откуда ты знаешь, что мир опасен?», «Кто тебе сказал, что ты должна всё контролировать?» Так находится мысль, которой вы когда-то поверили.</p></li>
+      <li><b>Работать с природой</b><p>Подбираем то, что подходит именно вам. Чувствительность остаётся, а установки, которые запускали тревогу, перестают управлять.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="case">
+  <h2>Пример из практики</h2>
+  <div class="thoughts">
+    <button type="button">«Я должна быть хорошей»</button>
+    <button type="button">«Если не буду стараться, меня не будут любить»</button>
+    <button type="button">«Я не имею права ошибаться»</button>
+  </div>
+  <p>Клиентка годами боялась увольнения, ухода партнёра, осуждения. В карте её Меркурий в Раке: мысли крепко связаны с чувствами и памятью, и приказ «посмотри рационально» с ними не работает. Работали через образы, возвращение к старым историям и тело. Тревога перестала быть для неё проблемой.</p>
+  <p class="hint">Нажмите на мысль, которая знакома вам: она попадёт в заявку.</p>
+</section>
+
+<section class="routes" id="routes">
+  <h2>С чем можно прийти</h2>
+  <div class="tabs" role="tablist" id="tabs"></div>
+  <article class="route" id="route">
+    <p class="q" id="qq"></p>
+    <h3 id="qt"></h3>
+    <ul id="ql"></ul>
+    <p id="qr"></p>
+    <a class="btn" href="#form" id="qb">Хочу это обсудить</a>
+  </article>
+</section>
+
+<section class="about" id="about">
+  <figure><img src="img/alla.webp" width="900" height="900" alt="Алла Алексеевна Иванова, психолог" loading="lazy"></figure>
+  <div>
+    <h2>Всё началось с листовки в Доме Книги на Невском</h2>
+    <p>25 лет назад я начала путь как психолог и быстро увидела: хорошие, проверенные методики работают не со всеми. Я искала способ быстрее и глубже видеть структуру личности.</p>
+    <p>В одной из книг по психологии лежала листовка с приглашением учиться астрологии. Я пошла с долей скепсиса и услышала о планетах не как о предсказателях судьбы, а как о психологических архетипах. Карта по Дейну Радьяру это не приговор, а портрет потенциала.</p>
+    <p>Так появилась синхропсихология. Метод мы разработали вместе с врачом-психотерапевтом Эрнестом Анатольевичем Цветковым: он соединяет астрологическую семантику и глубинные модели психоанализа. Без «прошлых жизней» и поверхностных диагнозов.</p>
+    <p class="sign">Я не лечу и не гадаю. Помогаю увидеть, как вы устроены.</p>
+  </div>
+</section>
+
+<section class="guide">
+  <h2>Начните с гайда</h2>
+  <p>«Тревога не враг. Это сигнал. Как я работаю с тревогой». Бот в Telegram отдаст его бесплатно.</p>
+  <a class="btn light" href="https://t.me/psychologi_with_alla_bot" target="_blank" rel="noopener">Открыть бота</a>
+  <a class="plain" href="https://t.me/uroki_samoraz" target="_blank" rel="noopener">Мой канал «Жизнь как проект»</a>
+</section>
+
+<section class="form-sec" id="form">
+  <h2>Запись на консультацию</h2>
+  <form id="lead" novalidate>
+    <label>Как вас зовут<input name="name" required autocomplete="name"></label>
+    <label>Телефон или ник в Telegram<input name="phone" required></label>
+    <label>Что сейчас беспокоит<textarea name="message" rows="4"></textarea></label>
+    <input type="text" name="_gotcha" class="trap" tabindex="-1" autocomplete="off">
+    <label class="check"><input type="checkbox" name="consent"><span>Согласна(ен) на обработку данных по <a href="privacy.html">политике конфиденциальности</a></span></label>
+    <button class="btn" type="submit">Отправить заявку</button>
+    <p class="note" id="note" role="status"></p>
+    <p class="alt">Можно написать напрямую: <a href="https://t.me/Alla_Astro" target="_blank" rel="noopener">@Alla_Astro</a></p>
+  </form>
+</section>
+</main>
+
+<footer>
+  <p>Алла Алексеевна Иванова, психолог. Консультация не заменяет медицинскую помощь: при тяжёлом состоянии обратитесь к врачу.</p>
+  <a href="privacy.html">Политика конфиденциальности</a>
+</footer>
+<script src="script.js"></script>
+<script>(function(){try{var u="https://lead-relay.leestygpt.workers.dev/hit",d=JSON.stringify({s:"alla-sinhro",p:location.pathname.replace(/^\/alla-sinhro/,"")||"/",r:document.referrer});if(navigator.sendBeacon)navigator.sendBeacon(u,d);else fetch(u,{method:"POST",body:d,keepalive:true,mode:"no-cors"})}catch(e){}})();</script>
+</body>
+</html>
