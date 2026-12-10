@@ -23,7 +23,8 @@
   "homeLatest": 3,
   "staticPages": [
     "/",
-    "/presentation.html"
+    "/presentation.html",
+    "/voprosy.html"
   ],
   "indexNowKey": "fad3de48e84a52f6596654bc86846181",
   "previewSecret": "bcff73aa8c894741",
