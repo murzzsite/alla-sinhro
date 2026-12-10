@@ -1,0 +1,24 @@
+{
+  "site": "https://murzzsite.github.io/alla-sinhro",
+  "updated": "2026-12-10",
+  "awaiting": [
+    {
+      "slug": "pochemu-trevoga-vozvraschaetsya",
+      "path": "articles/pochemu-trevoga-vozvraschaetsya.md",
+      "title": "Тревога возвращается после техник: о чём она сигналит",
+      "description": "Почему дыхание и упражнения помогают ненадолго, о чём может сигналить тревога и какие вопросы помогают найти мысль, которая за ней стоит.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/alla-sinhro/blog/preview/357c31697998/pochemu-trevoga-vozvraschaetsya/"
+    },
+    {
+      "slug": "ya-dolzhna-byt-horoshey",
+      "path": "articles/ya-dolzhna-byt-horoshey.md",
+      "title": "«Я должна быть хорошей»: как установка поддерживает тревогу",
+      "description": "Как установки «я должна быть хорошей» и «мне нельзя ошибаться» поддерживают тревогу, как их заметить и что можно проверить самостоятельно.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/alla-sinhro/blog/preview/ac81724a6355/ya-dolzhna-byt-horoshey/"
+    }
+  ],
+  "scheduled": [],
+  "published": []
+}
