@@ -1,0 +1,40 @@
+{
+  "siteName": "Алла Алексеевна Иванова, психолог",
+  "siteUrl": "https://murzzsite.github.io/alla-sinhro",
+  "lang": "ru",
+  "repo": "murzzsite/alla-sinhro",
+  "ref": "A9RYYR3N4M",
+  "workerUrl": "https://lead-relay.leestygpt.workers.dev",
+  "blogTitle": "Блог",
+  "blogDescription": "Статьи психолога о тревоге, внутренних установках и синхропсихологии.",
+  "homeTitle": "Полезные статьи",
+  "author": {
+    "name": "Алла Алексеевна Иванова",
+    "jobTitle": "",
+    "type": "Person"
+  },
+  "ctaTitle": "Хотите разобрать это на консультации?",
+  "ctaText": "Напишите, что сейчас беспокоит, и оставьте контакт.",
+  "ctaButton": "Записаться",
+  "ctaUrl": "/#form",
+  "disclaimer": "Статья носит информационный характер и не заменяет консультацию специалиста. Это не медицинская помощь: диагнозы не ставятся, определённый результат не обещается. Если есть угроза вашей безопасности, звоните 112.",
+  "telegramNotify": true,
+  "cadenceDays": 3,
+  "homeLatest": 3,
+  "staticPages": [
+    "/",
+    "/presentation.html"
+  ],
+  "indexNowKey": "fad3de48e84a52f6596654bc86846181",
+  "previewSecret": "bcff73aa8c894741",
+  "theme": {
+    "accent": "var(--wine)",
+    "bg": "var(--paper)",
+    "surface": "var(--card)",
+    "ink": "var(--ink)",
+    "text": "var(--ink)",
+    "soft": "var(--soft)",
+    "line": "var(--line)",
+    "accent-soft": "color-mix(in srgb, var(--wine) 10%, #ffffff)"
+  }
+}
