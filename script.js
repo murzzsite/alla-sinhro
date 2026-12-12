@@ -147,3 +147,4 @@ form.addEventListener('submit', async e => {
     console.error(err); note.textContent = 'Не удалось отправить. Напишите в Telegram: @Alla_Astro';
   } finally { btn.disabled = false; btn.textContent = 'Отправить заявку'; }
 });
+document.querySelectorAll('[data-service]').forEach(a => a.addEventListener('click', () => pickedRoute = a.dataset.service));
