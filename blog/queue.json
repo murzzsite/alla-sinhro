@@ -1,7 +1,23 @@
 {
   "site": "https://murzzsite.github.io/alla-sinhro",
-  "updated": "2026-12-13",
+  "updated": "2026-12-14",
   "awaiting": [
+    {
+      "slug": "ne-mogu-rasslabitsya-postoyannoe-napryazhenie",
+      "path": "articles/ne-mogu-rasslabitsya-postoyannoe-napryazhenie.md",
+      "title": "Не получается расслабиться: что держит внутреннее напряжение",
+      "description": "Почему не получается расслабиться даже в спокойный день, какие мысли поддерживают напряжение и с чего начать их разбирать с психологом.",
+      "reading_time": "5 мин чтения",
+      "preview_url": "https://murzzsite.github.io/alla-sinhro/blog/preview/0d80a79b1bbc/ne-mogu-rasslabitsya-postoyannoe-napryazhenie/"
+    },
+    {
+      "slug": "povtoryayuschiysya-stsenariy-v-otnosheniyah",
+      "path": "articles/povtoryayuschiysya-stsenariy-v-otnosheniyah.md",
+      "title": "Снова тот же сценарий: почему рядом похожие люди",
+      "description": "Снова похожие люди и те же конфликты: как заметить свой сценарий общения, где теряются границы и что можно сделать дальше.",
+      "reading_time": "4 мин чтения",
+      "preview_url": "https://murzzsite.github.io/alla-sinhro/blog/preview/1a3889274a00/povtoryayuschiysya-stsenariy-v-otnosheniyah/"
+    },
     {
       "slug": "ya-dolzhna-byt-horoshey",
       "path": "articles/ya-dolzhna-byt-horoshey.md",
