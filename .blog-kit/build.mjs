@@ -168,8 +168,7 @@ ${body}
 </main>
 ${footerHtml}
 ${hasScript ? `<script src="${BASE}/script.js" defer></script>` : ''}
-${metrika}
-${hitScript}
+<script src="${BASE}/cookie.js" defer data-hit></script>
 </body>
 </html>`;
 }
