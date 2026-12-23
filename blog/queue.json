@@ -1,7 +1,15 @@
 {
   "site": "https://murzzsite.github.io/alla-sinhro",
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "awaiting": [
+    {
+      "slug": "kak-zamechat-svoi-potrebnosti",
+      "path": "articles/kak-zamechat-svoi-potrebnosti.md",
+      "title": "Как замечать свои потребности, когда весь день занят делами",
+      "description": "Работа, отношения и бытовые задачи могут вытеснять время на собственные ощущения. Небольшая пауза помогает заметить, как вы себя чувствуете и что вам сейчас доступно.",
+      "reading_time": "2 мин чтения",
+      "preview_url": "https://murzzsite.github.io/alla-sinhro/blog/preview/2060b10da088/kak-zamechat-svoi-potrebnosti/"
+    },
     {
       "slug": "ne-mogu-rasslabitsya-postoyannoe-napryazhenie",
       "path": "articles/ne-mogu-rasslabitsya-postoyannoe-napryazhenie.md",
