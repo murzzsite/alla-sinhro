@@ -1,42 +1,31 @@
 {
   "site": "https://murzzsite.github.io/alla-sinhro",
   "updated": "2026-12-24",
-  "awaiting": [
-    {
-      "slug": "kak-zamechat-svoi-potrebnosti",
-      "path": "articles/kak-zamechat-svoi-potrebnosti.md",
-      "title": "Как замечать свои потребности, когда весь день занят делами",
-      "description": "Работа, отношения и бытовые задачи могут вытеснять время на собственные ощущения. Небольшая пауза помогает заметить, как вы себя чувствуете и что вам сейчас доступно.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://murzzsite.github.io/alla-sinhro/blog/preview/2060b10da088/kak-zamechat-svoi-potrebnosti/"
-    },
+  "awaiting": [],
+  "scheduled": [
     {
       "slug": "ne-mogu-rasslabitsya-postoyannoe-napryazhenie",
-      "path": "articles/ne-mogu-rasslabitsya-postoyannoe-napryazhenie.md",
       "title": "Не получается расслабиться: что держит внутреннее напряжение",
-      "description": "Почему не получается расслабиться даже в спокойный день, какие мысли поддерживают напряжение и с чего начать их разбирать с психологом.",
-      "reading_time": "5 мин чтения",
-      "preview_url": "https://murzzsite.github.io/alla-sinhro/blog/preview/0d80a79b1bbc/ne-mogu-rasslabitsya-postoyannoe-napryazhenie/"
+      "date": "2026-12-27"
     },
     {
       "slug": "povtoryayuschiysya-stsenariy-v-otnosheniyah",
-      "path": "articles/povtoryayuschiysya-stsenariy-v-otnosheniyah.md",
       "title": "Снова тот же сценарий: почему рядом похожие люди",
-      "description": "Снова похожие люди и те же конфликты: как заметить свой сценарий общения, где теряются границы и что можно сделать дальше.",
-      "reading_time": "4 мин чтения",
-      "preview_url": "https://murzzsite.github.io/alla-sinhro/blog/preview/1a3889274a00/povtoryayuschiysya-stsenariy-v-otnosheniyah/"
+      "date": "2026-12-30"
     },
     {
       "slug": "ya-dolzhna-byt-horoshey",
-      "path": "articles/ya-dolzhna-byt-horoshey.md",
       "title": "«Я должна быть хорошей»: как установка поддерживает тревогу",
-      "description": "Как установки «я должна быть хорошей» и «мне нельзя ошибаться» поддерживают тревогу, как их заметить и что можно проверить самостоятельно.",
-      "reading_time": "2 мин чтения",
-      "preview_url": "https://murzzsite.github.io/alla-sinhro/blog/preview/ac81724a6355/ya-dolzhna-byt-horoshey/"
+      "date": "2027-01-02"
     }
   ],
-  "scheduled": [],
   "published": [
+    {
+      "slug": "kak-zamechat-svoi-potrebnosti",
+      "title": "Как замечать свои потребности, когда весь день занят делами",
+      "url": "https://murzzsite.github.io/alla-sinhro/blog/kak-zamechat-svoi-potrebnosti/",
+      "date": "2026-12-24"
+    },
     {
       "slug": "pochemu-trevoga-vozvraschaetsya",
       "title": "Тревога возвращается после техник: о чём она сигналит",
