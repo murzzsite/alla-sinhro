@@ -1,13 +1,8 @@
 {
   "site": "https://murzzsite.github.io/alla-sinhro",
-  "updated": "2026-12-26",
+  "updated": "2026-12-27",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "ne-mogu-rasslabitsya-postoyannoe-napryazhenie",
-      "title": "Не получается расслабиться: что держит внутреннее напряжение",
-      "date": "2026-12-27"
-    },
     {
       "slug": "povtoryayuschiysya-stsenariy-v-otnosheniyah",
       "title": "Снова тот же сценарий: почему рядом похожие люди",
@@ -20,6 +15,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "ne-mogu-rasslabitsya-postoyannoe-napryazhenie",
+      "title": "Не получается расслабиться: что держит внутреннее напряжение",
+      "url": "https://murzzsite.github.io/alla-sinhro/blog/ne-mogu-rasslabitsya-postoyannoe-napryazhenie/",
+      "date": "2026-12-27"
+    },
     {
       "slug": "kak-zamechat-svoi-potrebnosti",
       "title": "Как замечать свои потребности, когда весь день занят делами",
