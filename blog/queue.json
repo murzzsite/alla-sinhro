@@ -1,13 +1,8 @@
 {
   "site": "https://murzzsite.github.io/alla-sinhro",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "awaiting": [],
   "scheduled": [
-    {
-      "slug": "povtoryayuschiysya-stsenariy-v-otnosheniyah",
-      "title": "Снова тот же сценарий: почему рядом похожие люди",
-      "date": "2026-12-30"
-    },
     {
       "slug": "ya-dolzhna-byt-horoshey",
       "title": "«Я должна быть хорошей»: как установка поддерживает тревогу",
@@ -15,6 +10,12 @@
     }
   ],
   "published": [
+    {
+      "slug": "povtoryayuschiysya-stsenariy-v-otnosheniyah",
+      "title": "Снова тот же сценарий: почему рядом похожие люди",
+      "url": "https://murzzsite.github.io/alla-sinhro/blog/povtoryayuschiysya-stsenariy-v-otnosheniyah/",
+      "date": "2026-12-30"
+    },
     {
       "slug": "ne-mogu-rasslabitsya-postoyannoe-napryazhenie",
       "title": "Не получается расслабиться: что держит внутреннее напряжение",
