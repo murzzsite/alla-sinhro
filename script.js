@@ -156,6 +156,27 @@ $('qb').addEventListener('click', () => pickedRoute = $('qt').textContent);
 const form = $('lead'), note = $('note');
 form.addEventListener('submit', async e => {
   e.preventDefault();
+  {
+    const fields = e.currentTarget.elements;
+    if (fields._gotcha.value || e.currentTarget.querySelector('button[type="submit"]').disabled) return;
+    const feedback = document.getElementById('note');
+    const contactField = fields.phone;
+    const value = contactField.value.trim();
+    const digits = value.replace(/\D/g, '');
+    const phone = /^\+?[\d\s().–—-]+$/.test(value) && digits.length >= 8 && digits.length <= 15
+      && (!/^\+7/.test(value) || digits.length === 11);
+    const handle = /[\p{L}]/u.test(value) && value.length >= 3 && !/^(?:https?:\/\/)?t\.me\/?$/i.test(value);
+    if (!fields.name.value.trim()) {
+      feedback.textContent = 'Укажите, как к вам обращаться.';
+      fields.name.focus();
+      return;
+    }
+    if (!phone && !handle) {
+      feedback.textContent = 'Укажите полный номер телефона или ник в Telegram.';
+      contactField.focus();
+      return;
+    }
+  }
   const btn = form.querySelector('button[type=submit]'), v = n => form.elements[n].value.trim();
   if (!v('name') || !v('phone')) { note.textContent = 'Укажите имя и контакт'; return; }
   if (!form.elements.consent.checked) { note.textContent = 'Нужно согласие на обработку данных'; return; }
