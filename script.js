@@ -154,8 +154,25 @@ let pickedSignal = '', pickedRoute = '';
 $('rBtn').addEventListener('click', () => pickedSignal = signalName);
 $('qb').addEventListener('click', () => pickedRoute = $('qt').textContent);
 const form = $('lead'), note = $('note');
+let sendingLead = false;
+async function submitLead(options) {
+  const request = new AbortController();
+  const deadline = setTimeout(() => request.abort(), 15000);
+  sendingLead = true;
+  try {
+    const response = await fetch(LEAD_ENDPOINT, { ...options, signal: request.signal });
+    if (!response.ok) throw new Error('HTTP ' + response.status);
+    const receipt = await response.json();
+    if (!receipt || receipt.ok !== true) throw new Error('No delivery confirmation');
+  } finally {
+    clearTimeout(deadline);
+    sendingLead = false;
+  }
+}
+
 form.addEventListener('submit', async e => {
   e.preventDefault();
+  if (sendingLead) return;
   {
     const fields = e.currentTarget.elements;
     if (fields._gotcha.value || e.currentTarget.querySelector('button[type="submit"]').disabled) return;
@@ -184,11 +201,10 @@ form.addEventListener('submit', async e => {
   const payload = {name: v('name'), phone: v('phone'), message: [v('message'), ...extra].filter(Boolean).join('\n'), _gotcha: v('_gotcha')};
   btn.disabled = true; btn.textContent = 'Отправляем…'; note.textContent = '';
   try {
-    const resp = await fetch(LEAD_ENDPOINT, {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(withChecklistSource(payload))});
-    if (!resp.ok) throw new Error('HTTP ' + resp.status);
+    await submitLead({method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(withChecklistSource(payload))});
     note.textContent = 'Спасибо! Алла Алексеевна свяжется с вами.'; form.reset();
   } catch (err) {
-    console.error(err); note.textContent = 'Не удалось отправить. Напишите в Telegram: @Alla_Astro';
+    console.error(err); note.textContent = 'Не удалось подтвердить отправку. Данные остались в форме. Напишите в Telegram: @Alla_Astro';
   } finally { btn.disabled = false; btn.textContent = 'Отправить заявку'; }
 });
 document.querySelectorAll('[data-service]').forEach(a => a.addEventListener('click', () => pickedRoute = a.dataset.service));
