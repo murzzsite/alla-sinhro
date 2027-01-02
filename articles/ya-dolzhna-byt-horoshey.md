@@ -14,7 +14,7 @@ faq:
     a: "Нет. Это консультация психолога. При тяжёлом состоянии обратитесь к врачу."
   - q: "Как с вами связаться?"
     a: "Через заявку на сайте или в Telegram @Alla_Astro."
-status: approved
+status: published
 notified: true
 date: 2027-01-02
 ---

@@ -1,15 +1,15 @@
 {
   "site": "https://murzzsite.github.io/alla-sinhro",
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "awaiting": [],
-  "scheduled": [
+  "scheduled": [],
+  "published": [
     {
       "slug": "ya-dolzhna-byt-horoshey",
       "title": "«Я должна быть хорошей»: как установка поддерживает тревогу",
+      "url": "https://murzzsite.github.io/alla-sinhro/blog/ya-dolzhna-byt-horoshey/",
       "date": "2027-01-02"
-    }
-  ],
-  "published": [
+    },
     {
       "slug": "povtoryayuschiysya-stsenariy-v-otnosheniyah",
       "title": "Снова тот же сценарий: почему рядом похожие люди",
